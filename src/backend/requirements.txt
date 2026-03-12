@@ -1,0 +1,15 @@
+# Core
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.12.5          # pydantic-core 2.41.5 wheel already present for Python 3.14
+pydantic-core==2.41.5
+python-dotenv==1.0.1
+
+# Google Gemini SDK
+google-generativeai==0.8.3
+
+# Resource monitoring (optional but recommended)
+psutil==6.1.0
+
+# HTTP client
+httpx==0.27.2
